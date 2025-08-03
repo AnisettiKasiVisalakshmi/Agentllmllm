@@ -1,0 +1,183 @@
+/* app.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff0f0;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #19024d;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin-bottom: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.sidebar li .icon {
+  margin-right: 10px;
+}
+
+.sidebar li:hover {
+  transform: scale(1.05);
+  text-shadow: 1px 1px #fff;
+}
+
+.logout {
+  font-size: 14px;
+  background: #fff;
+  color: #19024d;
+  padding: 10px;
+  text-align: center;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.logout:hover {
+  background-color: #ffe5e5;
+}
+
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #fff5f5;
+}
+
+.chat h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message-container {
+  display: flex;
+}
+
+.message-container.bot {
+  justify-content: flex-start;
+}
+
+.message-container.user {
+  justify-content: flex-end;
+}
+
+.message {
+  padding: 10px 15px;
+  border-radius: 15px;
+  max-width: 60%;
+  word-wrap: break-word;
+  box-shadow: 2px 20px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.message.user {
+  background-color: #19024d;
+  color: white;
+  text-align: right;
+}
+
+.message.bot {
+  background-color: #ffffff;
+  color: #333;
+  text-align: left;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-area input:focus {
+  border-color: #19024d;
+  box-shadow: 0 0 5px rgba(255, 77, 77, 0.5);
+}
+
+.input-area button {
+  padding: 0 20px;
+  background-color: #19024d;
+  border: none;
+  border-radius: 50%;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.input-area button:hover {
+  background-color: #e60000;
+}
+.source-tag {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #888;
+}
+
+.loading-bar {
+  height: 4px;
+  width: 100%;
+  background: #eee;
+  margin: 5px 0;
+  position: relative;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 100%;
+  background-color: #19024d;
+  animation: loading 1s infinite;
+}
+
+@keyframes loading {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0%); }
+  100% { transform: translateX(100%); }
+}

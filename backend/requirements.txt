@@ -1,0 +1,8 @@
+Flask
+flask-cors
+google-generativeai
+python-dotenv
+langchain>=0.1.15
+langchain-google-genai
+pypdf
+
